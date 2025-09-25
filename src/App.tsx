@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import {
   BarChart,
   Bar,
@@ -16,7 +16,6 @@ import {
   LineChart,
   Line,
 } from "recharts";
-import Papa from "papaparse";
 import _ from "lodash";
 
 // Type definitions for summary statistics
